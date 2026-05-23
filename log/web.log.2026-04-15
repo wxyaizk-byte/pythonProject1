@@ -1,0 +1,12 @@
+2026-04-15 15:40:11,859 WARNING [selenium_manager.py(_process_logs:151)] - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json)
+2026-04-15 15:40:22,486 INFO [test_01_login.py(test_login:27)] - 登陆结果：密码错误1次,达到3次将锁定账户
+2026-04-15 15:58:50,675 WARNING [selenium_manager.py(_process_logs:151)] - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json)
+2026-04-15 16:00:36,649 WARNING [selenium_manager.py(_process_logs:151)] - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json)
+2026-04-15 16:02:23,075 WARNING [selenium_manager.py(_process_logs:151)] - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json)
+2026-04-15 16:03:21,700 WARNING [selenium_manager.py(_process_logs:151)] - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json)
+2026-04-15 16:04:28,524 WARNING [selenium_manager.py(_process_logs:151)] - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json)
+2026-04-15 16:04:39,083 WARNING [selenium_manager.py(_process_logs:151)] - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json)
+2026-04-15 16:10:29,203 WARNING [selenium_manager.py(_process_logs:151)] - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json)
+2026-04-15 16:10:40,613 INFO [test_02_register.py(test_register:19)] - 额度申请恭喜您，
+2026-04-15 16:11:03,433 WARNING [selenium_manager.py(_process_logs:151)] - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json)
+2026-04-15 16:11:19,025 INFO [test_02_register.py(test_register:19)] - 额度申请恭喜您，

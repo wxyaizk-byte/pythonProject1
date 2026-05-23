@@ -1,0 +1,11 @@
+2026-04-08 16:03:08,164 WARNING [selenium_manager.py(_process_logs:151)] - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json)
+2026-04-08 16:03:24,884 INFO [test_01_login.py(test_login:27)] - 登陆结果：密码错误1次,达到3次将锁定账户
+2026-04-08 16:03:31,347 WARNING [selenium_manager.py(_process_logs:151)] - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json)
+2026-04-08 16:03:48,015 INFO [test_01_login.py(test_login:27)] - 登陆结果：13800001001
+2026-04-08 16:03:54,403 WARNING [selenium_manager.py(_process_logs:151)] - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json)
+2026-04-08 16:04:11,059 INFO [test_01_login.py(test_login:27)] - 登陆结果：用户名或密码不能为空
+2026-04-08 16:04:18,500 WARNING [selenium_manager.py(_process_logs:151)] - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json)
+2026-04-08 16:04:35,160 INFO [test_01_login.py(test_login_fail:35)] - 登陆结果：密码错误1次,达到3次将锁定账户
+2026-04-08 16:04:41,567 WARNING [selenium_manager.py(_process_logs:151)] - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json)
+2026-04-08 16:05:26,547 WARNING [selenium_manager.py(_process_logs:151)] - Exception managing chrome: error sending request for url (https://googlechromelabs.github.io/chrome-for-testing/known-good-versions-with-downloads.json)
+2026-04-08 16:05:49,596 INFO [test_04_credit_application.py(test_04_credit_application:31)] - 额度申请10,000.00
